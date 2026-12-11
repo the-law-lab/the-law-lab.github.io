@@ -7,7 +7,7 @@ The Law Lab is a collaboration between political science researchers at Yale Uni
 
 ## Research
 
-The lab is currently working on a project to digitize Martindale-Hubbell directories. We are also preparing a working paper, "The Revolving Door of Justice? Employment and Sentencing Behavior Among State Trial Court Judges." [See our projects](projects).
+The lab is currently working on a project to digitize Martindale-Hubbell directories, contributing to a larger database of American lawyers throughout history. We are preparing a working paper, "The Revolving Door of Justice? Employment and Sentencing Behavior Among State Trial Court Judges," which uses original data to describe state trial judge behavior in Pennsylvania. [See our projects](projects).
 
 ## Team
 
