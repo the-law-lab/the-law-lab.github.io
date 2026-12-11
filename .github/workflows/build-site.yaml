@@ -16,7 +16,9 @@ permissions:
 
 jobs:
   build-site:
-    runs-on: ubuntu-latest
+    # pinned: since ubuntu-latest moved to a newer Ubuntu, installing the site's
+    # Ruby packages fails (likely the old posix-spawn gem). Revisit when updating gems.
+    runs-on: ubuntu-24.04
 
     steps:
       - name: Checkout main branch contents
